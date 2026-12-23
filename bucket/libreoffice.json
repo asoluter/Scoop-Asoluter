@@ -1,5 +1,5 @@
 {
-    "version": "26.8.4.1",
+    "version": "27.2.0.1",
     "description": "Powerful and free office suite, a successor to OpenOffice(.org).",
     "homepage": "https://libreoffice.org/",
     "license": "MPL-2.0",
@@ -9,12 +9,12 @@
     "notes": "If you are upgrading from portable version, you can migrate settings by copying \"$persist_dir\\Data\" to \"%AppData%\\LibreOffice\"",
     "architecture": {
         "64bit": {
-            "url": "https://downloadarchive.documentfoundation.org/libreoffice/old/26.8.4.1/win/x86_64/LibreOffice_26.8.4.1_Win_x86-64.msi#/dl.msi_",
-            "hash": "ee44cbdb322e78eb730ccc4f6a3363443f71918b8ac7970dd3297a44da4588db"
+            "url": "https://downloadarchive.documentfoundation.org/libreoffice/old/27.2.0.1/win/x86_64/LibreOffice_27.2.0.1_Win_x86-64.msi#/dl.msi_",
+            "hash": "1ca546a2f62a08ed09468b5adc679711f741513f67689c006de0ddfe606e75da"
         },
         "arm64": {
-            "url": "https://downloadarchive.documentfoundation.org/libreoffice/old/26.8.4.1/win/aarch64/LibreOffice_26.8.4.1_Win_aarch64.msi#/dl.msi_",
-            "hash": "87def4bd1dd8ad78cd7db9e0e16e0ee0e0035232afbca424668279a959c1e1d0"
+            "url": "https://downloadarchive.documentfoundation.org/libreoffice/old/27.2.0.1/win/aarch64/LibreOffice_27.2.0.1_Win_aarch64.msi#/dl.msi_",
+            "hash": "3aacce5de55ac02f90ca0b53bd839f9d3a858b20dc3ba1d4f40a7a434554eb08"
         }
     },
     "pre_install": [
